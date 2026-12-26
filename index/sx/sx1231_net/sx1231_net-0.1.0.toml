@@ -13,6 +13,6 @@ project-files = ["sx1231_net.gpr"]
 sx1231 = "~0.1.0"
 
 [origin]
-commit = "da7d4f939c4a3c8fbcd5da16f722fd6cc451a6f0"
+commit = "3aab800d3d2b2715406fc1347e6168f0959d4106"
 url = "git+https://github.com/0ncoming-Storm/sx1231_net.git"
 
