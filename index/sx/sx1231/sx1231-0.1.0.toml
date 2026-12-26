@@ -10,6 +10,6 @@ tags = ["embedded", "radio", "sx1231", "rfm69", "spark"]
 project-files = ["sx1231.gpr"]
 
 [origin]
-commit = "edef65e195e2a1274c5efea5da55c5498030d6dd"
+commit = "fed72a0ee1ec5d18bffd86d48ad3413396108b01"
 url = "git+https://github.com/0ncoming-Storm/sx1231.git"
 
